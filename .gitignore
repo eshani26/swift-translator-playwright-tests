@@ -15,7 +15,6 @@ test-results.json
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -25,5 +24,4 @@ Thumbs.db
 npm-debug.log*
 
 # Environment
-.env
-.env.local
+config.bat
